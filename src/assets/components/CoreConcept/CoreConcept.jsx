@@ -1,3 +1,5 @@
+import './CoreConcepts.css';
+
 export default function CoreConcept({ image, title, description }) {
   return (
     <li>
@@ -5,4 +7,4 @@ export default function CoreConcept({ image, title, description }) {
       <h3>{title}</h3>
       <p>{description}</p>
       </li>
-      );
+      );}
